@@ -5,12 +5,14 @@ import org.example.tg.dto.UserResponseDto;
 import org.example.tg.dto.UserShortDto;
 import org.example.tg.dto.UserUpdateDto;
 import org.example.tg.model.User;
+import org.example.tg.repository.UserRepository;
 import org.mapstruct.*;
 
 @Mapper(componentModel = "spring")
 public interface UserMapper {
     UserResponseDto toResponseDto(User user);
     UserShortDto toUserShortDto(User user);
+    User toUser(UserRegistrationDto userRegistrationDto);
 
     @Mapping(target = "id", ignore = true)
     @Mapping(target = "password", ignore = true)

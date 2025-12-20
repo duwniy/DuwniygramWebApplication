@@ -53,10 +53,6 @@ public class GlobalExceptionHandler {
             String errorMessage = error.getDefaultMessage();
             errors.put(fieldName, errorMessage);
         });
-package org.example.tg.exception;
-
-public class d {
-}
 
         log.error("Validation failed: {}", errors);
 
